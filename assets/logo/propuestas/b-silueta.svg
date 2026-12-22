@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ADOVVE isotipo B - Silueta">
+  <rect width="120" height="120" rx="30" fill="#FF6A00"/>
+  <path d="M22 90 V58 L42 35 L60 55 L78 35 L98 58 V90 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#FF6A00">
+    <rect x="33" y="60" width="8" height="8" rx="1.5"/><rect x="43" y="60" width="8" height="8" rx="1.5"/>
+    <rect x="33" y="70" width="8" height="8" rx="1.5"/><rect x="43" y="70" width="8" height="8" rx="1.5"/>
+    <path d="M72 90 V73 a6 6 0 0 1 12 0 V90 Z"/>
+  </g>
+</svg>

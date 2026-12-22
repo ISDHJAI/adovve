@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120" role="img" aria-label="ADOVVE HOMES">
+  <g transform="scale(.6)">
+  <rect width="200" height="200" rx="48" fill="#FF6A00"/>
+  <g transform="translate(100,100) scale(.74) translate(-100,-100)"><g transform="translate(10,-6)">
+    <mask id="m534195b"><rect x="-50" y="-50" width="300" height="300" fill="white"/>
+      <polygon points="30,100 65,65 100,100 100,148 30,148" fill="black" stroke="black" stroke-width="30" stroke-linejoin="round"/></mask>
+    <mask id="m534195f"><rect x="-50" y="-50" width="300" height="300" fill="white"/>
+      <path d="M57 160 V127 a8 8 0 0 1 16 0 V160 Z" fill="black"/></mask>
+    <polygon points="80,100 115,65 150,100 150,148 80,148" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round" mask="url(#m534195b)"/>
+    <polygon points="30,100 65,65 100,100 100,148 30,148" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round" mask="url(#m534195f)"/>
+  </g></g>
+</g>
+  <text x="146" y="72" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="52" letter-spacing="5" fill="#363837">ADO<tspan fill="#FF6A00">VV</tspan>E</text>
+  <text x="149" y="102" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="15" letter-spacing="11" fill="#7A7C7B">HOMES</text>
+</svg>

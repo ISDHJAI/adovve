@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ADOVVE isotipo">
+  <g transform="translate(-5,-6)">
+    <mask id="m266291"><rect x="-50" y="-50" width="300" height="300" fill="white"/>
+      <polygon points="40,140 80,70 120,140" fill="black" stroke="black" stroke-width="36" stroke-linejoin="round"/></mask>
+    <path d="M98 138 L132 78 L166 138" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" mask="url(#m266291)"/>
+    <polygon points="40,140 80,70 120,140" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  </g>
+</svg>

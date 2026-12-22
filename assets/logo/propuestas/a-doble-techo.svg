@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ADOVVE isotipo A - Doble techo">
+  <!-- La W de ADOVVE invertida = M = dos techos a dos aguas -->
+  <rect width="120" height="120" rx="30" fill="#FF6A00"/>
+  <path d="M26 88 V57 L43 38 L60 57 L77 38 L94 57 V88 Z" fill="none" stroke="#FFFFFF" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M53 88 V74 a7 7 0 0 1 14 0 V88" fill="#FFFFFF"/>
+</svg>

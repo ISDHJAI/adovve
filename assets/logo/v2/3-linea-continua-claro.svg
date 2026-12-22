@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ADOVVE isotipo">
+  <rect width="200" height="200" rx="48" fill="#F7F6F4"/>
+  <g transform="translate(100,100) scale(.74) translate(-100,-100)"><g transform="translate(-10,-5)">
+    <path d="M92 120 V150 H40 V95 L75 60 L110 95 L145 60 L180 95 V150 H128 V120" fill="none" stroke="#FF6A00" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+</svg>

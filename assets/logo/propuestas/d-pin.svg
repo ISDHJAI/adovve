@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ADOVVE isotipo D - Pin de ubicación">
+  <rect width="120" height="120" rx="30" fill="#FF6A00"/>
+  <path d="M60 104 C60 104 26 72 26 50 a34 34 0 0 1 68 0 C94 72 60 104 60 104 Z" fill="#FFFFFF"/>
+  <path d="M41 66 V52 L50.5 42 L60 52 L69.5 42 L79 52 V66 Z" fill="none" stroke="#FF6A00" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="56" y="57" width="8" height="9" rx="1.5" fill="#FF6A00"/>
+</svg>
