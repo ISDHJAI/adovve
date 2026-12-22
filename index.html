@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADOVVE Homes · Hogares premium</title>
+  <meta name="description" content="ADOVVE Homes: desarrollos residenciales premium. Conoce Terram y Novara, casas modernas con diseño contemporáneo y opciones de crédito.">
+  <meta name="theme-color" content="#FF6A00">
+  <link rel="icon" href="assets/logo/isotipo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div data-include="nav"></div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2200&q=80" alt="Fachada de casa moderna al atardecer">
+      </div>
+      <div class="grain-layer"></div>
+      <div class="container hero-content">
+        <div class="hero-row">
+          <div>
+            <span class="eyebrow reveal">Desarrollos residenciales premium</span>
+            <h1 class="reveal d1" style="margin-top:18px">Tu hogar, <em>a otro nivel.</em></h1>
+            <p class="hero-sub reveal d2">Casas de diseño contemporáneo, pensadas para vivir con calma. Información clara, acompañamiento real y opciones de crédito a tu medida.</p>
+          </div>
+          <div class="hero-stats reveal d3">
+            <div><strong data-count="2">0</strong><span>Desarrollos activos</span></div>
+            <div><strong data-count="98" data-suffix="%">0</strong><span>Clientes satisfechos</span></div>
+          </div>
+        </div>
+
+        <form class="search-bar reveal d3" id="search" aria-label="Buscar desarrollo">
+          <div class="search-field">
+            <label for="s-dev">Desarrollo</label>
+            <select id="s-dev" name="desarrollo">
+              <option value="">Todos</option>
+              <option value="terram">Terram</option>
+              <option value="novara">Novara</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="s-cred">Tipo de crédito</label>
+            <select id="s-cred" name="credito">
+              <option value="">Cualquiera</option>
+              <option value="bancario">Bancario</option>
+              <option value="infonavit">Infonavit</option>
+              <option value="fovissste">Fovissste</option>
+              <option value="cofinavit">Cofinavit</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Buscar <span data-icon="arrow"></span></button>
+        </form>
+      </div>
+      <span class="scroll-cue" aria-hidden="true"></span>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee grain" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Diseño contemporáneo</span><span><em>Plusvalía</em></span><span>Seguridad 24/7</span><span>Amenidades premium</span><span><em>Crédito a tu medida</em></span><span>Entrega puntual</span>
+        <span>Diseño contemporáneo</span><span><em>Plusvalía</em></span><span>Seguridad 24/7</span><span>Amenidades premium</span><span><em>Crédito a tu medida</em></span><span>Entrega puntual</span>
+      </div>
+    </div>
+
+    <!-- ============ DESARROLLOS ============ -->
+    <section class="section bg-gray grain grain-dark" id="desarrollos">
+      <div class="container">
+        <div class="head-row">
+          <div class="section-head reveal">
+            <span class="eyebrow">Desarrollos</span>
+            <h2>Dos lugares para <span class="hl">empezar</span> tu historia.</h2>
+          </div>
+          <p class="reveal d1" style="max-width:380px;color:var(--gray-500);font-size:17px">Cada desarrollo ADOVVE está diseñado con arquitectura limpia, luz natural y espacios que crecen contigo.</p>
+        </div>
+
+        <div class="dev-grid">
+          <a href="terram.html" class="dev-card reveal">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80" alt="Casa modelo del desarrollo Terram" loading="lazy">
+            <div class="dev-card-top">
+              <span class="badge"><span class="dot"></span>Disponible</span>
+              <span class="badge badge-orange">Preventa</span>
+            </div>
+            <div class="dev-card-body">
+              <h3>TERRAM</h3>
+              <p class="loc">Residencial privado · Zona norte</p>
+              <div class="spec-row">
+                <span><i data-icon="bed"></i>3</span>
+                <span><i data-icon="bath"></i>2.5</span>
+                <span><i data-icon="car"></i>2</span>
+                <span><i data-icon="area"></i>165 m²</span>
+              </div>
+              <div class="dev-card-foot">
+                <div class="price"><small>Desde</small><strong>$2,950,000</strong></div>
+                <span class="round-arrow" data-icon="arrow"></span>
+              </div>
+            </div>
+          </a>
+
+          <a href="novara.html" class="dev-card reveal d1">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=80" alt="Casa modelo del desarrollo Novara" loading="lazy">
+            <div class="dev-card-top">
+              <span class="badge"><span class="dot"></span>Disponible</span>
+              <span class="badge badge-orange">Nuevo</span>
+            </div>
+            <div class="dev-card-body">
+              <h3>NOVARA</h3>
+              <p class="loc">Residencial con club · Zona poniente</p>
+              <div class="spec-row">
+                <span><i data-icon="bed"></i>3–4</span>
+                <span><i data-icon="bath"></i>3.5</span>
+                <span><i data-icon="car"></i>2</span>
+                <span><i data-icon="area"></i>210 m²</span>
+              </div>
+              <div class="dev-card-foot">
+                <div class="price"><small>Desde</small><strong>$3,650,000</strong></div>
+                <span class="round-arrow" data-icon="arrow"></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MANIFIESTO NARANJA ============ -->
+    <section class="section bg-orange grain manifest">
+      <div class="chevrons" style="left:0;right:0;bottom:0;height:260px;background-size:100% 40px"></div>
+      <div class="container">
+        <span class="eyebrow">Nuestra promesa</span>
+        <h2 class="reveal" style="margin-top:20px">La casa de tus sueños <span class="hl hl-white">existe.</span> Y está más cerca de lo que imaginas.</h2>
+        <div class="reveal d1" style="display:flex;gap:12px;margin-top:40px;flex-wrap:wrap">
+          <a href="#contacto" class="btn btn-dark">Agendar visita <span data-icon="arrow"></span></a>
+          <a href="#credito" class="btn btn-ghost-light">Ver opciones de crédito</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS / POR QUÉ ============ -->
+    <section class="section bg-onyx grain" id="nosotros">
+      <div class="container">
+        <div class="split" style="margin-bottom:96px">
+          <div class="split-media reveal framed" style="overflow:visible">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Interior luminoso de sala moderna" loading="lazy" style="border-radius:var(--radius-card)">
+            <div class="float-card">
+              <span class="num" data-count="15" data-suffix="+">0</span>
+              <div><strong>Años de experiencia</strong><p>construyendo hogares con propósito.</p></div>
+            </div>
+          </div>
+          <div>
+            <div class="section-head reveal" style="margin-bottom:28px">
+              <span class="eyebrow">Sobre ADOVVE</span>
+              <h2>Cada detalle, <span class="hl">pensado</span> para ti.</h2>
+              <p>En ADOVVE creemos que una casa premium no es solo metros cuadrados: es luz, calma, materiales nobles y una comunidad que se siente segura. Diseñamos cada desarrollo para que vivir bien sea lo natural.</p>
+            </div>
+            <ul class="check-list reveal d1">
+              <li>Arquitectura contemporánea con doble altura y luz natural</li>
+              <li>Acabados premium y materiales certificados</li>
+              <li>Ubicaciones con alta plusvalía</li>
+              <li>Escrituración y entrega con fechas claras</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+            <h3>Diseño que se siente</h3>
+            <p>Espacios abiertos, iluminación natural y distribución inteligente.</p>
+          </div>
+          <div class="why-card reveal d1">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Seguridad 24/7</h3>
+            <p>Acceso controlado, videovigilancia y comunidad privada.</p>
+          </div>
+          <div class="why-card reveal d2">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div>
+            <h3>Plusvalía real</h3>
+            <p>Zonas en crecimiento con servicios, escuelas y vialidades.</p>
+          </div>
+          <div class="why-card reveal d3">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Acompañamiento</h3>
+            <p>Un asesor contigo desde la primera visita hasta la entrega.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CRÉDITO ============ -->
+    <section class="section bg-paper" id="credito">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Financiamiento</span>
+          <h2>Opciones para comprar <em>tu hogar.</em></h2>
+          <p>Te ayudamos a elegir el esquema que mejor se adapta a ti. Combina créditos y usa tus ahorros de la forma más conveniente.</p>
+        </div>
+        <div class="credit-grid">
+          <a href="terram.html?credito=bancario#credito" class="credit-card featured reveal">
+            <span class="tag">Más elegido</span>
+            <h3>Bancario</h3>
+            <p>Hasta 90% de financiamiento con las principales instituciones. Plazos de 5 a 20 años.</p>
+            <span class="more">Simular <span data-icon="arrow" style="display:inline-flex;width:18px"></span></span>
+          </a>
+          <a href="terram.html?credito=infonavit#credito" class="credit-card reveal d1">
+            <span class="tag">Infonavit</span>
+            <h3>Infonavit</h3>
+            <p>Usa tu crédito y tu subcuenta de vivienda. Te ayudamos con la precalificación.</p>
+            <span class="more">Simular <span data-icon="arrow" style="display:inline-flex;width:18px"></span></span>
+          </a>
+          <a href="terram.html?credito=fovissste#credito" class="credit-card reveal d2">
+            <span class="tag">Fovissste</span>
+            <h3>Fovissste</h3>
+            <p>Para trabajadores del Estado. Tradicional, Para Todos o en conjunto.</p>
+            <span class="more">Simular <span data-icon="arrow" style="display:inline-flex;width:18px"></span></span>
+          </a>
+          <a href="terram.html?credito=cofinavit#credito" class="credit-card reveal d3">
+            <span class="tag">Cofinavit</span>
+            <h3>Cofinavit</h3>
+            <p>Suma Infonavit + banco para alcanzar una casa de mayor valor.</p>
+            <span class="more">Simular <span data-icon="arrow" style="display:inline-flex;width:18px"></span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="section bg-gray grain grain-dark" id="proceso">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Proceso de compra</span>
+          <h2>Sin complicaciones, <span class="hl">paso a paso.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><div class="step-line"></div><h3>Conoce</h3><p>Agenda tu visita y recorre la casa muestra con un asesor.</p></div>
+          <div class="step reveal d1"><div class="step-line"></div><h3>Elige</h3><p>Selecciona modelo, lote y acabados que van contigo.</p></div>
+          <div class="step reveal d2"><div class="step-line"></div><h3>Financia</h3><p>Te ayudamos a precalificar y armar tu crédito ideal.</p></div>
+          <div class="step reveal d3"><div class="step-line"></div><h3>Estrena</h3><p>Firma, escritura y recibe las llaves de tu nuevo hogar.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="section bg-paper">
+      <div class="container">
+        <div class="head-row">
+          <div class="section-head reveal">
+            <span class="eyebrow">Testimonios</span>
+            <h2><em>Historias reales</em> de quienes ya viven ADOVVE.</h2>
+          </div>
+          <div class="slider-btns">
+            <button class="icon-btn" data-slide="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="icon-btn" data-slide="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <!-- Testimonios de ejemplo: reemplazar por testimonios reales -->
+        <div class="testi-track reveal">
+          <article class="testi"><span class="stars">★★★★★</span><p class="quote">“Desde la primera visita todo fue claro. Nos acompañaron con el crédito y entregaron en la fecha prometida.”</p><div class="who"><span class="avatar">MR</span><div><strong>Mariana R.</strong><span>Propietaria en Terram</span></div></div></article>
+          <article class="testi"><span class="stars">★★★★★</span><p class="quote">“La calidad de los acabados se nota. La casa tiene una luz increíble y la privada es muy tranquila.”</p><div class="who"><span class="avatar">JC</span><div><strong>Jorge C.</strong><span>Propietario en Novara</span></div></div></article>
+          <article class="testi"><span class="stars">★★★★★</span><p class="quote">“Usamos Cofinavit y nos explicaron cada paso. Cero sorpresas, mucha atención.”</p><div class="who"><span class="avatar">AL</span><div><strong>Ana y Luis</strong><span>Propietarios en Terram</span></div></div></article>
+          <article class="testi"><span class="stars">★★★★★</span><p class="quote">“Buscábamos algo moderno y seguro para los niños. Novara superó lo que imaginábamos.”</p><div class="who"><span class="avatar">PG</span><div><strong>Paola G.</strong><span>Propietaria en Novara</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section bg-paper" id="contacto" style="padding-top:0">
+      <div class="container">
+        <div class="cta-box bg-onyx grain">
+          <div class="reveal">
+            <span class="eyebrow">Agenda tu visita</span>
+            <h2 style="margin-top:16px">Ven a <span class="hl">conocer</span> tu próxima casa.</h2>
+            <p>Déjanos tus datos y un asesor te contactará por WhatsApp para agendar un recorrido por la casa muestra.</p>
+          </div>
+          <form class="form reveal d1" data-wa>
+            <div class="form-row">
+              <input class="input" name="nombre" placeholder="Nombre completo" required autocomplete="name">
+              <input class="input" name="telefono" placeholder="Teléfono" type="tel" required autocomplete="tel">
+            </div>
+            <div class="form-row">
+              <select class="input" name="desarrollo" required>
+                <option value="">Desarrollo de interés</option>
+                <option>Terram</option><option>Novara</option><option>Ambos</option>
+              </select>
+              <select class="input" name="credito">
+                <option value="">Tipo de crédito</option>
+                <option>Bancario</option><option>Infonavit</option><option>Fovissste</option><option>Cofinavit</option><option>Contado</option>
+              </select>
+            </div>
+            <textarea class="input" name="mensaje" placeholder="¿Algo que debamos saber? (opcional)"></textarea>
+            <button class="btn btn-primary" type="submit">Enviar por WhatsApp <span data-icon="arrow"></span></button>
+            <p class="form-note">Al enviar aceptas nuestro aviso de privacidad.</p>
+            <p class="form-ok">¡Gracias! Abrimos WhatsApp para que nos envíes tu mensaje.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

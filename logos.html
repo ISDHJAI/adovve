@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10 propuestas de isotipo · ADOVVE</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logo/isotipo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .iso-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .iso { background: #fff; border-radius: 32px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; }
+    .iso-stage { position: relative; display: grid; place-items: center; padding: 34px 20px 26px; background: var(--paper); }
+    .iso-stage svg { width: 190px; height: 190px; }
+    .iso-num { position: absolute; top: 18px; left: 20px; font-weight: 800; font-size: 14px; color: var(--gray-500); letter-spacing: .1em; }
+    .iso-tag { position: absolute; top: 14px; right: 16px; padding: 6px 12px; border-radius: 999px; background: var(--orange-soft); color: var(--orange-deep); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .iso-body { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 18px; flex: 1; }
+    .iso-body h3 { font-size: 26px; }
+    .iso-body h3 em { color: var(--orange); }
+    .iso-body p { color: var(--gray-500); font-size: 15px; }
+    .lock { display: flex; align-items: center; gap: 12px; }
+    .lock svg { width: 64px; height: 64px; flex: none; }
+    .lock .w { font-weight: 800; font-size: 30px; letter-spacing: .1em; line-height: 1; }
+    .lock .w b { color: var(--orange); }
+    .lock .s { font-size: 10px; font-weight: 700; letter-spacing: .42em; margin-top: 6px; opacity: .6; }
+    .apps { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: auto; padding-top: 18px; border-top: 1px solid var(--gray-200); }
+    .fbc { width: 74px; height: 74px; border-radius: 50%; background: var(--orange); display: grid; place-items: center; }
+    .fbc svg { width: 54px; height: 54px; }
+    .dark-lock { background: var(--onyx); color: #fff; border-radius: 16px; padding: 10px 18px 10px 10px; }
+    .dark-lock svg { width: 46px; height: 46px; }
+    .dark-lock .w { font-size: 22px; }
+    .mini { display: flex; gap: 10px; align-items: flex-end; }
+    .lbl { font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--gray-500); }
+    .tagline-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 40px; }
+    .tagline-box div { background: #fff; border-radius: 22px; padding: 22px; box-shadow: var(--shadow-sm); }
+    .tagline-box strong { display: block; font-size: 18px; }
+    .tagline-box span { color: var(--gray-500); font-size: 14px; }
+    @media (max-width: 900px) { .iso-grid, .tagline-box { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-nav="solid">
+  <div data-include="nav"></div>
+  <main id="main">
+    <section class="section bg-gray grain grain-dark" style="padding-top:150px">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Isotipo · 10 propuestas minimalistas</span>
+          <h2>Que se note que <span class="hl">vendes casas.</span></h2>
+          <p>Sin cuadro de fondo ni estilo de app: cada símbolo funciona solo, como el de una inmobiliaria. Tres usan la W de ADOVVE, dos la W invertida (M), una la A, una la O y el resto comunica directamente casas, terrenos, departamentos y entrega de llaves. Debajo de cada uno ves el logo completo, la foto de perfil de Facebook y la versión en fondo oscuro.</p>
+        </div>
+        <div class="iso-grid" id="grid"></div>
+
+        <div class="section-head reveal" style="margin:80px 0 0">
+          <span class="eyebrow">Descriptor</span>
+          <h2 style="font-size:clamp(28px,3.4vw,42px)">Para que se lea inmobiliaria, cambia <em>“HOMES”</em> por:</h2>
+        </div>
+        <div class="tagline-box reveal">
+          <div><strong>ADOVVE · BIENES RAÍCES</strong><span>El más claro: cualquiera entiende que vendes propiedades. Recomendado.</span></div>
+          <div><strong>ADOVVE · INMOBILIARIA</strong><span>Directo y formal; ideal para Facebook y Google.</span></div>
+          <div><strong>ADOVVE HOMES</strong><span>Más aspiracional, pero en México se entiende menos como inmobiliaria.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="js/isotipos.js"></script>
+  <script>
+    const ON = "#363837", OR = "#FF6A00", WH = "#FFFFFF";
+    document.getElementById("grid").innerHTML = ISOTIPOS.map((it, i) => `
+      <article class="iso reveal">
+        <div class="iso-stage">
+          <span class="iso-num">${String(i + 1).padStart(2, "0")}</span>
+          <span class="iso-tag">${it.tag}</span>
+          ${isotipoSVG(it, ON, OR)}
+        </div>
+        <div class="iso-body">
+          <h3>${it.t}</h3>
+          <p>${it.d}</p>
+          <div class="lock">${isotipoSVG(it, ON, OR)}<div><div class="w">ADO<b>VV</b>E</div><div class="s">BIENES RAÍCES</div></div></div>
+          <div class="apps">
+            <div style="text-align:center"><div class="fbc">${isotipoSVG(it, WH, ON)}</div><div class="lbl" style="margin-top:6px">Facebook</div></div>
+            <div class="lock dark-lock">${isotipoSVG(it, WH, OR)}<div><div class="w">ADO<b>VV</b>E</div><div class="s">BIENES RAÍCES</div></div></div>
+            <div style="text-align:center"><div class="mini">${isotipoSVG(it, ON, OR, 32)}${isotipoSVG(it, ON, OR, 20)}</div><div class="lbl" style="margin-top:6px">32 · 20 px</div></div>
+          </div>
+        </div>
+      </article>`).join("");
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

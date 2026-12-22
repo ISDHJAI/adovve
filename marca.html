@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual de marca · ADOVVE Homes</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logo/isotipo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .bm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .bm-tile { border-radius: var(--radius-card); padding: 48px 32px; min-height: 260px; display: grid; place-items: center; position: relative; overflow: hidden; }
+    .bm-tile small { position: absolute; left: 22px; bottom: 18px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .6; }
+    .bm-tile img { max-width: 100%; }
+    .swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+    .sw { border-radius: 22px; overflow: hidden; background: #fff; box-shadow: var(--shadow-sm); }
+    .sw div { height: 140px; }
+    .sw p { padding: 14px 16px; font-size: 13px; color: var(--gray-500); }
+    .sw strong { display: block; color: var(--onyx); font-size: 15px; }
+    .type-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .type-card { background: #fff; border-radius: var(--radius-card); padding: 40px; box-shadow: var(--shadow-sm); }
+    .type-card .aa { font-size: 120px; line-height: 1; }
+    .names { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .name { padding: 26px; border-radius: 22px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
+    .name strong { font-size: 22px; letter-spacing: .06em; display: block; }
+    .name strong b { color: var(--orange); }
+    .name span { color: var(--gray-300); font-size: 14px; }
+    .concept { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: center; }
+    @media (max-width: 900px) { .bm-grid, .type-row, .concept { grid-template-columns: 1fr; } .swatches, .names { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body data-nav="solid">
+  <div data-include="nav"></div>
+  <main id="main">
+    <section class="section" style="padding-top:160px">
+      <div class="container concept">
+        <div class="bm-tile bg-orange grain reveal" style="min-height:380px">
+          <img src="assets/logo/isotipo.svg" alt="Isotipo ADOVVE" width="220" height="220" style="border-radius:52px;box-shadow:0 30px 60px rgba(0,0,0,.25)">
+        </div>
+        <div class="reveal d1">
+          <span class="eyebrow">Manual de marca</span>
+          <h1 style="font-size:clamp(40px,5.4vw,72px);margin-top:16px">La <span class="hl">VV</span> invertida son dos casas.</h1>
+          <p style="margin-top:20px;font-size:18px;color:var(--gray-500)">El isotipo toma la “W de beso” —las dos V de ADOVVE— y la voltea: se convierte en una M formada por dos casas sólidas, una detrás de otra: comunidad, crecimiento y solidez. La puerta en arco invita a entrar. Es letra, es hogar y es bienvenida.</p>
+          <ul class="check-list">
+            <li>Isotipo: dos casas sólidas superpuestas que forman la M, con puerta en arco; un solo color</li>
+            <li>Imagotipo: isotipo + “ADOVVE” con la VV en naranja + “HOMES” espaciado</li>
+            <li>Área de respeto mínima: la altura de la puerta alrededor del logo</li>
+            <li><a href="logos.html" style="color:var(--orange)">Ver las 4 propuestas de isotipo →</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-gray grain grain-dark" style="padding-top:90px">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Versiones del logotipo</span><h2>Imagotipo e <em>isotipo.</em></h2></div>
+        <div class="bm-grid">
+          <div class="bm-tile reveal" style="background:#fff"><img src="assets/logo/imagotipo.svg" alt="Imagotipo a color" width="300"><small>Positivo</small></div>
+          <div class="bm-tile bg-onyx grain reveal d1"><img src="assets/logo/imagotipo-blanco.svg" alt="Imagotipo en negativo" width="300"><small style="color:#fff">Negativo</small></div>
+          <div class="bm-tile bg-orange grain reveal d2"><img src="assets/logo/isotipo.svg" alt="Isotipo" width="130" style="filter:drop-shadow(0 18px 30px rgba(0,0,0,.25))"><small style="color:#fff">Isotipo / favicon / redes</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Paleta</span><h2>Naranja que <span class="hl">enciende</span>, gris que da calma.</h2></div>
+        <div class="swatches reveal">
+          <div class="sw"><div style="background:#FF6A00"></div><p><strong>Naranja ADOVVE</strong>#FF6A00 · Principal</p></div>
+          <div class="sw"><div style="background:#FF8A33"></div><p><strong>Naranja claro</strong>#FF8A33 · Acentos</p></div>
+          <div class="sw"><div style="background:#852F00"></div><p><strong>Naranja profundo</strong>#852F00 · Texto sobre suave</p></div>
+          <div class="sw"><div class="grain" style="background:#363837"></div><p><strong>Gris ónix + grano</strong>#363837 · Fondos</p></div>
+          <div class="sw"><div class="grain grain-dark" style="background:#E3E3E5"></div><p><strong>Gris niebla + grano</strong>#E3E3E5 · Secciones</p></div>
+          <div class="sw"><div style="background:#F7F6F4;border-bottom:1px solid #eee"></div><p><strong>Papel</strong>#F7F6F4 · Base</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-paper" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Tipografía</span><h2>Geométrica y <em>elegante.</em></h2></div>
+        <div class="type-row">
+          <div class="type-card reveal"><div class="aa" style="font-weight:800">Aa</div><h3 style="font-size:28px;margin-top:20px">Outfit</h3><p style="color:var(--gray-500);margin-top:8px">Títulos, textos, botones. Pesos 400 · 600 · 800. Geométrica, moderna y muy legible (igual al estilo de tus referencias).</p></div>
+          <div class="type-card reveal d1"><div class="aa serif" style="color:var(--orange)">Aa</div><h3 style="font-size:28px;margin-top:20px">Playfair Display Italic</h3><p style="color:var(--gray-500);margin-top:8px">Solo para resaltar una palabra o frase dentro de un título (como hace hu.com.mx). Aporta el toque premium.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-onyx grain">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Recursos gráficos</span><h2>Elementos que <span class="hl">repiten</span> la marca.</h2></div>
+        <div class="why-grid">
+          <div class="why-card reveal"><h3>Palabra en caja</h3><p>Resalta 1–2 palabras clave con fondo naranja, blanco u ónix.</p><p style="margin-top:16px;font-size:24px;font-weight:700;color:#fff">Tu casa <span class="hl">existe.</span></p></div>
+          <div class="why-card reveal d1"><h3>Chevrones</h3><p>Líneas de techos apiladas, derivadas de la VV, como textura de fondo.</p><div style="position:relative;height:70px;margin-top:16px"><div class="chevrons" style="inset:0;opacity:.6"></div></div></div>
+          <div class="why-card reveal d2"><h3>Grano</h3><p>Ruido blanco sutil sobre grises y naranjas: da textura de papel y sensación premium.</p></div>
+          <div class="why-card reveal d3"><h3>Píldoras</h3><p>Botones, etiquetas y buscadores totalmente redondeados; tarjetas con esquinas de 28 px.</p><div style="margin-top:16px"><span class="btn btn-primary btn-sm">Agendar visita</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-paper">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Naming</span><h2>Alternativas a <em>“Homes”.</em></h2><p>ADOVVE funciona solo; el segundo término define el tono. Recomendación: <strong>ADOVVE Homes</strong> para marca paraguas y usar “Residencial” en cada desarrollo (Terram Residencial, Novara Residencial).</p></div>
+        <div class="names bg-onyx grain reveal" style="padding:24px;border-radius:var(--radius-card)">
+          <div class="name"><strong>ADO<b>VV</b>E Homes</strong><span>Cálido, claro, internacional.</span></div>
+          <div class="name"><strong>ADO<b>VV</b>E Living</strong><span>Estilo de vida premium.</span></div>
+          <div class="name"><strong>ADO<b>VV</b>E Residencial</strong><span>Más formal y local.</span></div>
+          <div class="name"><strong>ADO<b>VV</b>E Desarrollos</strong><span>Corporativo, de constructora.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
